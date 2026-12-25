@@ -1,0 +1,3 @@
+units("mm")
+balon = sphere(110, segs=48, rings=24) | mat("azul", color=(0.1, 0.3, 0.9), roughness=0.4)
+balon
